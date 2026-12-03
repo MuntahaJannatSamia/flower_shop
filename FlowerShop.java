@@ -46,4 +46,11 @@ public class FlowerShop {
         frame.add(panel);
         frame.setVisible(true);
     }
+    public static void showFlowers(JFrame frame) {
+        JPanel panel = new JPanel(new GridLayout(2, 3, 15, 15));
+        JFrame flowerFrame = new JFrame("FLORÈA - Our Flowers");
+        flowerFrame.setSize(750, 500);
+        flowerFrame.setLocationRelativeTo(frame);
+        flowerFrame.add(panel);
+        flowerFrame.setVisible(true);
 }
