@@ -41,5 +41,10 @@ class Flower{
             System.out.println("Image not found: " + imagePath);
         }
     }
-    
+    // getters (the only way to read private data)
+    public String getName()      { return name; }
+    public double getPrice()     { return price; }
+    public int getStock()        { return stock; }
+
+    public Color getPetalColor() { return petalColor; }
     
