@@ -42,9 +42,19 @@ class Flower{
         }
     }
     // getters (the only way to read private data)
-    public String getName()      { return name; }
-    public double getPrice()     { return price; }
-    public int getStock()        { return stock; }
-
-    public Color getPetalColor() { return petalColor; }
+    public String getName() {
+        return name; }  
+    public double getPrice() { 
+        return price; }
+    public int getStock() {
+        return stock; }
+    public Color getPetalColor() { 
+        return petalColor; }
     
+     // methods that safely change private data
+    public void reduceStock(int qty) {
+        stock -= qty; 
+    }
+    public void addStock(int qty) { 
+        stock += qty;
+    }
