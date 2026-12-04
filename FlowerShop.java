@@ -14,5 +14,12 @@ public class FlowerShop {
     private String name;          
     private double price;
     private int stock;
+
+      private Color petalColor;  
+    private Color centerColor;
+    private int petals;
+
+    private Image image;
+    private ImageIcon flowerIcon;
     
     
