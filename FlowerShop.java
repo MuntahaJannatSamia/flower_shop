@@ -33,5 +33,13 @@ public class FlowerShop {
         this.petals = petals;
 
             java.net.URL url = Flower.class.getResource(imagePath);
+         
+        if (url != null) {
+            flowerIcon = new ImageIcon(url);
+            image = flowerIcon.getImage();
+        } else {
+            System.out.println("Image not found: " + imagePath);
+        }
+    }
     
     
