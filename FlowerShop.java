@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 
 
-public class FlowerShop {
+class Flower{
     private String name;          
     private double price;
     private int stock;
