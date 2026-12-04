@@ -25,5 +25,11 @@ public class FlowerShop {
      public Flower(String name, double price, int stock,
                   Color petalColor, Color centerColor,
                   int petals, String imagePath) {
+           this.name = name;
+        this.price = price;
+        this.stock = stock;
+        this.petalColor = petalColor;
+        this.centerColor = centerColor;
+        this.petals = petals;
     
     
