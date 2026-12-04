@@ -11,7 +11,10 @@ import java.util.LinkedHashMap;
 
 
 public class FlowerShop {
-
+    private String name;          
+    private double price;
+    private int stock;
+    
     public static void main(String[] args) {
 
         JFrame frame = new JFrame("FLORÈA - Flower Shop");
