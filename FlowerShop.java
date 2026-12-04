@@ -31,5 +31,7 @@ public class FlowerShop {
         this.petalColor = petalColor;
         this.centerColor = centerColor;
         this.petals = petals;
+
+            java.net.URL url = Flower.class.getResource(imagePath);
     
     
