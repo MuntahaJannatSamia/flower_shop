@@ -58,3 +58,28 @@ class Flower{
     public void addStock(int qty) { 
         stock += qty;
     }
+     // draws this flower on the preview (every child inherits this)
+    public void draw(Graphics2D g, int cx, int cy, int size) {
+        if (image != null) {
+            g.drawImage(image,
+                    cx - size / 2,
+                    cy - size / 2,
+                    size, size, null);
+            return;
+        }
+        double w = Math.max(0.12, Math.min(0.4, 2.2 / petals)) * size;
+        AffineTransform old = g.getTransform();
+        for (int i = 0; i < petals; i++) {
+            g.rotate(2 * Math.PI * i / petals, cx, cy);
+            Ellipse2D petal = new Ellipse2D.Double(cx - w / 2, cy - size / 2.0, w, size / 2.0);
+            g.setColor(petalColor);
+            g.fill(petal);
+            g.setColor(petalColor.darker());
+            g.draw(petal);
+            g.setTransform(old);
+        }
+        double r = size * (petals > 10 ? 0.22 : 0.15);
+        g.setColor(centerColor);
+        g.fill(new Ellipse2D.Double(cx - r, cy - r, 2 * r, 2 * r));
+    }
+}
