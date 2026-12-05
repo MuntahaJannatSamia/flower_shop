@@ -95,3 +95,4 @@ class PinkRose extends Flower {
                 new Color(0xF06292), new Color(0xC2185B),
                 8, "/images/pinkrose.png");
     }
+}
