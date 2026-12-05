@@ -83,3 +83,8 @@ class Flower{
         g.fill(new Ellipse2D.Double(cx - r, cy - r, 2 * r, 2 * r));
     }
 }
+class Daisy extends Flower {
+    public Daisy() {
+        super("Daisy", 1.50, 35, Color.WHITE,
+                new Color(0xFFD54F), 12, "/images/daisy.png");
+    }
