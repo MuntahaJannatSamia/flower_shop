@@ -89,3 +89,8 @@ class Daisy extends Flower {
                 new Color(0xFFD54F), 12, "/images/daisy.png");
     }
 }
+class PinkRose extends Flower {
+    public PinkRose() {
+        super("Pink Rose", 3.00, 40,
+                new Color(0xF06292), new Color(0xC2185B),
+                8, "/images/pinkrose.png");
