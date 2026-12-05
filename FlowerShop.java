@@ -124,3 +124,33 @@ class Lily extends Flower {
                 6, "/images/lily.png");
     }
 }
+public class FlowerShop {
+
+    // colours and fonts
+    static final Color BG    = new Color(0xFFF0F5);
+    static final Color PINK  = new Color(0xE75480);
+    static final Color DARK  = new Color(0x5A2A3C);
+    static final Color GREEN = new Color(0x6B9080);
+    static final Font TITLE  = new Font("Serif", Font.BOLD, 28);
+    static final Font HEAD   = new Font("Serif", Font.BOLD, 18);
+    static final Font TEXT   = new Font("SansSerif", Font.PLAIN, 14);
+
+    // shop data
+    String[] wrapNames = {"Kraft Paper", "Satin Ribbon", "Luxury Box"};
+    double[] wrapPrices = {2.00, 4.00, 8.00};
+    Color[] wrapColors = {new Color(0xC8A27A), new Color(0xFDE2EC), DARK};
+    double cardPrice = 1.00;
+
+    ArrayList<Flower> flowers = new ArrayList<>();
+    LinkedHashMap<Integer, Integer> bouquet = new LinkedHashMap<>(); // flower index -> quantity
+    boolean bouquetCreated = false;
+
+    // screen parts
+    JFrame frame;
+    JComboBox<String> wrapBox;
+    JTextArea cardArea;
+    DefaultTableModel model;
+    JTable table;
+    JSpinner qtySpinner;
+    JTextArea billArea;
+    BouquetView view;
