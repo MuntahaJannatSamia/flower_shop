@@ -94,3 +94,4 @@ class PinkRose extends Flower {
         super("Pink Rose", 3.00, 40,
                 new Color(0xF06292), new Color(0xC2185B),
                 8, "/images/pinkrose.png");
+    }
