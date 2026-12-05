@@ -103,3 +103,10 @@ class RedRose extends Flower {
                 8, "/images/redrose.png");
     }
 }
+class Sunflower extends Flower {
+    public Sunflower() {
+        super("Sunflower", 2.50, 20,
+                new Color(0xFFC107), new Color(0x5D4037),
+                14, "/images/sunflower.png");
+    }
+}
