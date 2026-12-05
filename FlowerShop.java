@@ -110,3 +110,10 @@ class Sunflower extends Flower {
                 14, "/images/sunflower.png");
     }
 }
+class Tulip extends Flower {
+    public Tulip() {
+        super("Tulip", 2.00, 30,
+                new Color(0xFF7043), new Color(0xFFE0B2),
+                5, "/images/tulip.png");
+    }
+}
