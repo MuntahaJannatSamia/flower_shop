@@ -123,3 +123,4 @@ class Lily extends Flower {
                 new Color(0xBA68C8), new Color(0xFFEB3B),
                 6, "/images/lily.png");
     }
+}
