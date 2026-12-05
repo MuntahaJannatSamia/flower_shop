@@ -88,3 +88,4 @@ class Daisy extends Flower {
         super("Daisy", 1.50, 35, Color.WHITE,
                 new Color(0xFFD54F), 12, "/images/daisy.png");
     }
+}
