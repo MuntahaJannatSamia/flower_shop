@@ -102,3 +102,4 @@ class RedRose extends Flower {
                 new Color(0xD32F2F), new Color(0x7F0000),
                 8, "/images/redrose.png");
     }
+}
