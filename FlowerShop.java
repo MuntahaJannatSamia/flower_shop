@@ -117,3 +117,9 @@ class Tulip extends Flower {
                 5, "/images/tulip.png");
     }
 }
+class Lily extends Flower {
+    public Lily() {
+        super("Lily", 3.50, 25,
+                new Color(0xBA68C8), new Color(0xFFEB3B),
+                6, "/images/lily.png");
+    }
