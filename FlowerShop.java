@@ -467,6 +467,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             public void removeUpdate(DocumentEvent e)  { updateBill(); }
             public void changedUpdate(DocumentEvent e) { updateBill(); }
         });
+         JScrollPane sp = new JScrollPane(cardArea);
+        sp.setAlignmentX(Component.LEFT_ALIGNMENT);
+        sp.setMaximumSize(new Dimension(Integer.MAX_VALUE, 100));
+        form.add(sp);
+        form.add(Box.createVerticalStrut(20));
         
 
 
