@@ -333,5 +333,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         l.setAlignmentX(Component.LEFT_ALIGNMENT);
         return l;
     }
+     // ---------- STEP 1: create the bouquet ----------
+    JPanel buildStep1() {
+        JPanel p = makePanel("Step 1: Create Bouquet");
+        JPanel form = new JPanel();
 
 
