@@ -48,6 +48,45 @@ class Flower{
         Graphics2D g2 = src.createGraphics();
         g2.drawImage(img, 0, 0, null);
         g2.dispose();
+
+                // Sample top-left corner pixel as the background color
+        int bgRgb = src.getRGB(0, 0);
+        int bgR = (bgRgb >> 16) & 0xFF;
+        int bgG = (bgRgb >> 8) & 0xFF;
+        int bgB = bgRgb & 0xFF;
+
+        int tolerance = 35; // handles slight JPEG compression artifacts around edges
+
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int argb = src.getRGB(x, y);
+                int a = (argb >> 24) & 0xFF;
+                if (a == 0) continue;
+
+                int r = (argb >> 16) & 0xFF;
+                int g = (argb >> 8) & 0xFF;
+                int b = argb & 0xFF;
+
+                int dr = Math.abs(r - bgR);
+                int dg = Math.abs(g - bgG);
+                int db = Math.abs(b - bgB);
+
+                if (dr <= tolerance && dg <= tolerance && db <= tolerance) {
+                    int maxDiff = Math.max(dr, Math.max(dg, db));
+                    if (maxDiff <= tolerance / 2) {
+                        src.setRGB(x, y, 0x00000000); // transparent
+                    } else {
+                        // soft edge blend so borders don't look jagged
+                        float ratio = (float) (maxDiff - tolerance / 2) / (tolerance / 2f);
+                        int newAlpha = Math.max(0, Math.min(255, Math.round(ratio * 255)));
+                        src.setRGB(x, y, (newAlpha << 24) | (r << 16) | (g << 8) | b);
+                    }
+                }
+            }
+        }
+        return src;
+    }
+
     // getters (the only way to read private data)
     public String getName() {
         return name; }  
