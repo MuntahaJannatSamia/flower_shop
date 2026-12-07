@@ -240,9 +240,10 @@ public class FlowerShop {
 
     // shop data
     String[] wrapNames = {"Kraft Paper", "Satin Ribbon", "Luxury Box"};
-    double[] wrapPrices = {2.00, 4.00, 8.00};
+    double[] wrapPrices = {50.00, 100.00, 250.00};
     Color[] wrapColors = {new Color(0xC8A27A), new Color(0xFDE2EC), DARK};
-    double cardPrice = 1.00;
+  double cardPrice = 30.00;
+
 
     ArrayList<Flower> flowers = new ArrayList<>();
     LinkedHashMap<Integer, Integer> bouquet = new LinkedHashMap<>(); // flower index -> quantity
