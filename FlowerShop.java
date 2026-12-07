@@ -34,15 +34,20 @@ class Flower{
         this.centerColor = centerColor;
         this.petals = petals;
 
-           this.image = loadImage(imagePath);}
+           this.image = loadImage(imagePath);
+     }
          
-        if (url != null) {
-            flowerIcon = new ImageIcon(url);
-            image = flowerIcon.getImage();
-        } else {
-            System.out.println("Image not found: " + imagePath);
-        }
-    }
+         // removes solid/light background around the flower so only the flower shows
+    private static BufferedImage removeBackground(Image img) {
+        if (img == null) return null;
+        int w = img.getWidth(null);
+        int h = img.getHeight(null);
+        if (w <= 0 || h <= 0) return null;
+
+        BufferedImage src = new BufferedImage(w, h, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = src.createGraphics();
+        g2.drawImage(img, 0, 0, null);
+        g2.dispose();
     // getters (the only way to read private data)
     public String getName() {
         return name; }  
