@@ -296,4 +296,42 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         refresh();
         frame.setVisible(true);
     }
+    // ---------- helpers ----------
+    static String bdt(double amount) {
+        return String.format("%,.0f BDT", amount);
+    }
+
+    JPanel makePanel(String heading) {
+        JPanel p = new JPanel(new BorderLayout(0, 8));
+        p.setBackground(Color.WHITE);
+        p.setBorder(BorderFactory.createCompoundBorder(
+                BorderFactory.createLineBorder(PINK, 2),
+                BorderFactory.createEmptyBorder(12, 12, 12, 12)));
+        JLabel h = new JLabel(heading, JLabel.CENTER);
+        h.setFont(HEAD);
+        h.setForeground(DARK);
+        p.add(h, BorderLayout.NORTH);
+        return p;
+    }
+
+    JButton makeButton(String text, Color color, ActionListener action) {
+        JButton b = new JButton(text);
+        b.setBackground(color);
+        b.setForeground(Color.WHITE);
+        b.setFont(new Font("SansSerif", Font.BOLD, 14));
+        b.setOpaque(true);
+        b.setBorderPainted(false);
+        b.setFocusPainted(false);
+        b.setCursor(new Cursor(Cursor.HAND_CURSOR));
+        b.addActionListener(action);
+        return b;
+    }
+
+    JLabel makeLabel(String text) {
+        JLabel l = new JLabel(text);
+        l.setFont(TEXT);
+        l.setAlignmentX(Component.LEFT_ALIGNMENT);
+        return l;
+    }
+
 
