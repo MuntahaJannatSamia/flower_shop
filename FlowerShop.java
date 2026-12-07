@@ -258,3 +258,18 @@ public class FlowerShop {
     JSpinner qtySpinner;
     JTextArea billArea;
     BouquetView view;
+     public FlowerShop() {
+        flowers.add(new Daisy());
+        flowers.add(new PinkRose());
+        flowers.add(new RedRose());
+        flowers.add(new Sunflower());
+        flowers.add(new Tulip());
+        flowers.add(new Lily());
+
+        frame = new JFrame("Petal & Co. Flower Shop");
+        frame.setSize(1250, 720);
+        frame.setLocationRelativeTo(null);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.getContentPane().setBackground(BG);
+        frame.setLayout(new BorderLayout(10, 10));
+
