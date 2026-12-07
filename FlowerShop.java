@@ -153,11 +153,15 @@ class Flower{
      // draws this flower on the preview (every child inherits this)
     public void draw(Graphics2D g, int cx, int cy, int size) {
         if (image != null) {
-            g.drawImage(image,
-                    cx - size / 2,
-                    cy - size / 2,
-                    size, size, null);
-            return;
+            int iw = image.getWidth(null), ih = image.getHeight(null);
+            if (iw > 0 && ih > 0) {
+                double scale = (double) size / Math.max(iw, ih);   // keep the photo's proportions
+                int dw = (int) (iw * scale), dh = (int) (ih * scale);
+                g.setRenderingHint(RenderingHints.KEY_INTERPOLATION,
+                        RenderingHints.VALUE_INTERPOLATION_BICUBIC);
+                g.drawImage(image, cx - dw / 2, cy - dh / 2, dw, dh, null);
+                return;
+            }
         }
         double w = Math.max(0.12, Math.min(0.4, 2.2 / petals)) * size;
         AffineTransform old = g.getTransform();
@@ -175,6 +179,7 @@ class Flower{
         g.fill(new Ellipse2D.Double(cx - r, cy - r, 2 * r, 2 * r));
     }
 }
+//child classes
 class Daisy extends Flower {
     public Daisy() {
         super("Daisy", 1.50, 35, Color.WHITE,
