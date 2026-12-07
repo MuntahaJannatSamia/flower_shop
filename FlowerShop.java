@@ -87,6 +87,52 @@ class Flower{
         return src;
     }
 
+    // looks inside the classpath first, then searches for ./images on disk
+    private static Image loadImage(String path) {
+        String cleanPath = path.startsWith("/") ? path.substring(1) : path;
+
+        java.net.URL url = Flower.class.getResource(path);
+        if (url == null) {
+            url = Flower.class.getClassLoader().getResource(cleanPath);
+        }
+
+        Image img = null;
+        if (url != null) {
+            try {
+                img = ImageIO.read(url);
+            } catch (Exception ignored) { }
+            if (img == null) img = new ImageIcon(url).getImage();
+        } else {
+            java.io.File dir = new java.io.File(".").getAbsoluteFile();
+            for (int i = 0; i < 4 && dir != null; i++) {
+                java.io.File candidate = new java.io.File(dir, cleanPath);
+                if (candidate.exists()) {
+                    try {
+                        img = ImageIO.read(candidate);
+                    } catch (Exception ignored) { }
+                    if (img == null) img = new ImageIcon(candidate.getAbsolutePath()).getImage();
+                    break;
+                }
+                dir = dir.getParentFile();
+            }
+        }
+
+        if (img != null) {
+            MediaTracker tracker = new MediaTracker(new JPanel());
+            tracker.addImage(img, 0);
+            try {
+                tracker.waitForID(0);
+            } catch (InterruptedException ignored) { }
+
+            BufferedImage clean = removeBackground(img);
+            if (clean != null) {
+                return clean;
+            }
+        }
+
+        System.out.println("Image not found or invalid: " + path);
+        return null;                                         // falls back to the drawn flower
+    }
     // getters (the only way to read private data)
     public String getName() {
         return name; }  
