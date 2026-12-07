@@ -22,7 +22,7 @@ class Flower{
     private int petals;
 
     private Image image;
-    private ImageIcon flowerIcon;
+   
 
      public Flower(String name, double price, int stock,
                   Color petalColor, Color centerColor,
