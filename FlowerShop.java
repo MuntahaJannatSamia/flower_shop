@@ -272,4 +272,16 @@ public class FlowerShop {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.getContentPane().setBackground(BG);
         frame.setLayout(new BorderLayout(10, 10));
+JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER);
+        title.setFont(TITLE);
+        title.setForeground(PINK);
+        title.setBorder(BorderFactory.createEmptyBorder(12, 0, 0, 0));
+        frame.add(title, BorderLayout.NORTH);
 
+        JPanel center = new JPanel(new GridBagLayout());
+        center.setBackground(BG);
+        center.setBorder(BorderFactory.createEmptyBorder(5, 15, 15, 15));
+        GridBagConstraints g = new GridBagConstraints();
+        g.fill = GridBagConstraints.BOTH;
+        g.weighty = 1;
+        g.insets = new Insets(0, 6, 0, 6);
