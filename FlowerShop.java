@@ -34,7 +34,7 @@ class Flower{
         this.centerColor = centerColor;
         this.petals = petals;
 
-            java.net.URL url = Flower.class.getResource(imagePath);
+           this.image = loadImage(imagePath);}
          
         if (url != null) {
             flowerIcon = new ImageIcon(url);
