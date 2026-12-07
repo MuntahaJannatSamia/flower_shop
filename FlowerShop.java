@@ -398,6 +398,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
 
         form.add(makeLabel("Personal card message (optional)"));
         form.add(Box.createVerticalStrut(5));
-        
+           cardArea = new JTextArea(4, 15);
+        cardArea.setFont(TEXT);
+        cardArea.setBackground(BG);
+        cardArea.setLineWrap(true);
 
 
