@@ -285,3 +285,15 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         g.fill = GridBagConstraints.BOTH;
         g.weighty = 1;
         g.insets = new Insets(0, 6, 0, 6);
+         g.gridx = 0; g.weightx = 0.22;
+        center.add(buildStep1(), g);
+        g.gridx = 1; g.weightx = 0.38;
+        center.add(buildStep2(), g);
+        g.gridx = 2; g.weightx = 0.40;
+        center.add(buildRightSide(), g);
+
+        frame.add(center, BorderLayout.CENTER);
+        refresh();
+        frame.setVisible(true);
+    }
+
