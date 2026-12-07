@@ -182,45 +182,51 @@ class Flower{
 //child classes
 class Daisy extends Flower {
     public Daisy() {
-        super("Daisy", 1.50, 35, Color.WHITE,
-                new Color(0xFFD54F), 12, "/images/daisy.png");
+        super("Daisy", 40.00, 35, Color.WHITE,
+                new Color(0xFFD54F), 12, "/images/Daisy.jpg");
     }
 }
+
 class PinkRose extends Flower {
     public PinkRose() {
-        super("Pink Rose", 3.00, 40,
+        super("Pink Rose", 120.00, 40,
                 new Color(0xF06292), new Color(0xC2185B),
-                8, "/images/pinkrose.png");
+                8, "/images/Pink rose.jpg");
     }
 }
+
 class RedRose extends Flower {
     public RedRose() {
-        super("Red Rose", 3.50, 40,
+        super("Red Rose", 90.00, 40,
                 new Color(0xD32F2F), new Color(0x7F0000),
-                8, "/images/redrose.png");
+                8, "/images/Red rose.jpg");
     }
 }
+
 class Sunflower extends Flower {
     public Sunflower() {
-        super("Sunflower", 2.50, 20,
+        super("Sunflower", 80.00, 20,
                 new Color(0xFFC107), new Color(0x5D4037),
-                14, "/images/sunflower.png");
+                14, "/images/Sunflower.jpg");
     }
 }
+
 class Tulip extends Flower {
     public Tulip() {
-        super("Tulip", 2.00, 30,
+        super("Tulip", 120.00, 30,
                 new Color(0xFF7043), new Color(0xFFE0B2),
-                5, "/images/tulip.png");
+                5, "/images/Tulip.jpg");
     }
 }
+
 class Lily extends Flower {
     public Lily() {
-        super("Lily", 3.50, 25,
+        super("Lily", 120.00, 25,
                 new Color(0xBA68C8), new Color(0xFFEB3B),
-                6, "/images/lily.png");
+                6, "/images/Lily.jpg");
     }
 }
+// main Shop class
 public class FlowerShop {
 
     // colours and fonts
