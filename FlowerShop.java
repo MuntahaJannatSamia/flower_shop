@@ -491,6 +491,10 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         double flowersCost = 0;
         for (int i : bouquet.keySet())
             flowersCost += flowers.get(i).getPrice() * bouquet.get(i);
+           double wrapCost = wrapPrices[wrapBox.getSelectedIndex()];
+        double cardCost = cardArea.getText().trim().isEmpty() ? 0 : cardPrice;
+        return new double[]{flowersCost, wrapCost, cardCost};
+    }
 
 
 
