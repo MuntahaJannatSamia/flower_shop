@@ -461,6 +461,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             int qty = (int) qtySpinner.getValue();
         int already = bouquet.getOrDefault(row, 0);
         Flower f = flowers.get(row);
+        if (already + qty > f.getStock()) {
+            JOptionPane.showMessageDialog(frame,
+                    "Only " + f.getStock() + " " + f.getName() + "s available.",
+                    "Out of stock", JOptionPane.ERROR_MESSAGE);
+            return;
+        }
 
 
 
