@@ -341,6 +341,8 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         form.add(Box.createVerticalStrut(5));
          wrapBox = new JComboBox<>(wrapNames);
         wrapBox.setAlignmentX(Component.LEFT_ALIGNMENT);
+         wrapBox.setMaximumSize(new Dimension(Integer.MAX_VALUE, 30));
+        wrapBox.addActionListener(e -> updateBill());
     
 
             
