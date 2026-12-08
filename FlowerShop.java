@@ -403,6 +403,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             table.getColumnModel().getColumn(i).setCellRenderer(renderer);
 
         p.add(new JScrollPane(table), BorderLayout.CENTER);
+         JPanel row = new JPanel(new FlowLayout(FlowLayout.CENTER, 6, 8));
+        row.setBackground(Color.WHITE);
+        row.add(makeLabel("Qty:"));
+        qtySpinner = new JSpinner(new SpinnerNumberModel(1, 1, 50, 1));
+        row.add(qtySpinner);
 
 
 
