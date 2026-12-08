@@ -312,6 +312,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         p.add(h, BorderLayout.NORTH);
         return p;
     }
+     JButton makeButton(String text, Color color, ActionListener action) {
+        JButton b = new JButton(text);
+    
 
             
     
