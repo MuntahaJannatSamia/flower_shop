@@ -458,6 +458,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                                             "Select", JOptionPane.WARNING_MESSAGE);
             return;
         }
+            int qty = (int) qtySpinner.getValue();
+        int already = bouquet.getOrDefault(row, 0);
+        Flower f = flowers.get(row);
 
 
 
