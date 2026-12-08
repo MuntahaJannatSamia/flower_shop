@@ -334,6 +334,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
     JPanel buildStep1() {
         JPanel p = makePanel("Step 1: Create Bouquet");
         JPanel form = new JPanel();
+           form.setLayout(new BoxLayout(form, BoxLayout.Y_AXIS));
+        form.setBackground(Color.WHITE);
+
+        form.add(makeLabel("Choose wrapping"));
+        form.add(Box.createVerticalStrut(5));
     
 
             
