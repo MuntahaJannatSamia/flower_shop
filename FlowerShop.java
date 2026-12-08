@@ -455,6 +455,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         int row = table.getSelectedRow();
             if (row == -1) {
             JOptionPane.showMessageDialog(frame, "Please click a flower in the table.",
+                                            "Select", JOptionPane.WARNING_MESSAGE);
+            return;
+        }
 
 
 
