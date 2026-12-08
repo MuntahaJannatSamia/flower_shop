@@ -446,6 +446,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 "Bouquet created", JOptionPane.INFORMATION_MESSAGE);
         updateBill();
     }
+      void addFlower() {
+        if (!bouquetCreated) {
+            JOptionPane.showMessageDialog(frame, "Create your bouquet first.",
 
 
 
