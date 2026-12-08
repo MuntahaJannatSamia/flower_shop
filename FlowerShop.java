@@ -300,6 +300,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
     static String bdt(double amount) {
         return String.format("%,.0f BDT", amount);
     }
+    JPanel makePanel(String heading) {
+        JPanel p = new JPanel(new BorderLayout(0, 8));
+        p.setBackground(Color.WHITE);
+        p.setBorder(BorderFactory.createCompoundBorder(
+    
         
         
 
