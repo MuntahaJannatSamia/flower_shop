@@ -307,6 +307,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                BorderFactory.createLineBorder(PINK, 2),
                 BorderFactory.createEmptyBorder(12, 12, 12, 12)));
         JLabel h = new JLabel(heading, JLabel.CENTER);
+          h.setFont(HEAD);
+        h.setForeground(DARK);
+        p.add(h, BorderLayout.NORTH);
+        return p;
+    }
+
             
     
         
