@@ -318,6 +318,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         b.setForeground(Color.WHITE);
         b.setFont(new Font("SansSerif", Font.BOLD, 14));
         b.setOpaque(true);
+        b.setBorderPainted(false);
+        b.setFocusPainted(false);
+        b.setCursor(new Cursor(Cursor.HAND_CURSOR));
+        b.addActionListener(action);
+        return b;
+    }
     
 
             
