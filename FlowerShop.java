@@ -359,6 +359,8 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
          JScrollPane sp = new JScrollPane(cardArea);
         sp.setAlignmentX(Component.LEFT_ALIGNMENT);
         sp.setMaximumSize(new Dimension(Integer.MAX_VALUE, 100));
+          form.add(sp);
+        form.add(Box.createVerticalStrut(20));
     
 
             
