@@ -439,6 +439,13 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         right.add(bill, BorderLayout.SOUTH);
         return right;
     }
+    // ---------- ACTIONS ----------
+    void createBouquet() {
+        bouquetCreated = true;
+        JOptionPane.showMessageDialog(frame, "Your bouquet is ready. Now select your flowers in Step 2!",
+                "Bouquet created", JOptionPane.INFORMATION_MESSAGE);
+        updateBill();
+    }
 
 
 
