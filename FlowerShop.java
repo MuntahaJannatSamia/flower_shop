@@ -376,6 +376,16 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         model = new DefaultTableModel(cols, 0) {
             public boolean isCellEditable(int r, int c) { return false; }
         };
+        table = new JTable(model);
+        table.setRowHeight(34);
+        table.setFont(TEXT);
+        table.setBackground(BG);
+        table.setSelectionBackground(new Color(0xF8BBD0));
+        table.setSelectionForeground(DARK);
+        table.getTableHeader().setBackground(PINK);
+        table.getTableHeader().setForeground(Color.WHITE);
+        table.getTableHeader().setFont(new Font("SansSerif", Font.BOLD, 14));
+
 
     
 
