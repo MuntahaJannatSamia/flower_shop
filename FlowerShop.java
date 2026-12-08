@@ -324,6 +324,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         b.addActionListener(action);
         return b;
     }
+      JLabel makeLabel(String text) {
+        JLabel l = new JLabel(text);
+        l.setFont(TEXT);
+        l.setAlignmentX(Component.LEFT_ALIGNMENT);
+        return l;
+    }
     
 
             
