@@ -470,6 +470,8 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             bouquet.put(row, already + qty);
         updateBill();
     }
+     void removeFlower() {
+        int row = table.getSelectedRow();
 
 
 
