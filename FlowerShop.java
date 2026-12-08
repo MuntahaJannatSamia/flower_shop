@@ -501,6 +501,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                     "Empty", JOptionPane.WARNING_MESSAGE);
             return;
         }
+              double[] t = totals();
+        for (int i : bouquet.keySet())
+            flowers.get(i).reduceStock(bouquet.get(i));   // automatic inventory update 
 
 
 
