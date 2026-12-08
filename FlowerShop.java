@@ -422,6 +422,13 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         view = new BouquetView();
         preview.add(view, BorderLayout.CENTER);
         right.add(preview, BorderLayout.CENTER);
+        JPanel bill = makePanel("Order Bill");
+        bill.setPreferredSize(new Dimension(300, 250));
+        billArea = new JTextArea();
+        billArea.setFont(new Font("Monospaced", Font.PLAIN, 13));
+        billArea.setBackground(BG);
+        billArea.setEditable(false);
+        bill.add(new JScrollPane(billArea), BorderLayout.CENTER);
 
 
 
