@@ -414,6 +414,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         p.add(row, BorderLayout.SOUTH);
         return p;
     }
+    // ---------- RIGHT SIDE: live bouquet picture + bill ----------
+    JPanel buildRightSide() {
+        JPanel right = new JPanel(new BorderLayout(0, 10));
+        right.setBackground(BG);
+
 
 
 
