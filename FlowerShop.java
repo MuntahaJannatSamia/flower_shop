@@ -509,6 +509,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 "Order complete", JOptionPane.INFORMATION_MESSAGE);
         reset();
     }
+     void reset() {
+        bouquet.clear();
+        bouquetCreated = false;
+        cardArea.setText("");
+        refresh();
+    }
 
 
 
