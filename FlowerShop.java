@@ -467,6 +467,10 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                     "Out of stock", JOptionPane.ERROR_MESSAGE);
             return;
         }
+            bouquet.put(row, already + qty);
+        updateBill();
+    }
+
 
 
 
