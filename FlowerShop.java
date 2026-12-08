@@ -345,6 +345,8 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         wrapBox.addActionListener(e -> updateBill());
           form.add(wrapBox);
         form.add(Box.createVerticalStrut(15));
+            form.add(makeLabel("Personal card message (optional)"));
+        form.add(Box.createVerticalStrut(5));
     
 
             
