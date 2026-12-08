@@ -351,6 +351,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         cardArea.setFont(TEXT);
         cardArea.setBackground(BG);
         cardArea.setLineWrap(true);
+           cardArea.getDocument().addDocumentListener(new DocumentListener() {
+            public void insertUpdate(DocumentEvent e)  { updateBill(); }
+            public void removeUpdate(DocumentEvent e)  { updateBill(); }
+            public void changedUpdate(DocumentEvent e) { updateBill(); }
+        }); 
     
 
             
