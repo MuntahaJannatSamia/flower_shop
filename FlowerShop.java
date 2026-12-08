@@ -429,6 +429,14 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         billArea.setBackground(BG);
         billArea.setEditable(false);
         bill.add(new JScrollPane(billArea), BorderLayout.CENTER);
+        JPanel row = new JPanel(new FlowLayout(FlowLayout.CENTER, 8, 4));
+        row.setBackground(Color.WHITE);
+        row.add(makeButton("Checkout", PINK, e -> checkout()));
+        row.add(makeButton("Clear", DARK, e -> reset()));
+        bill.add(row, BorderLayout.SOUTH);
+        right.add(bill, BorderLayout.SOUTH);
+        return right;
+    }
 
 
 
