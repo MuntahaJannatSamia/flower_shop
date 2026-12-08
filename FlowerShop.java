@@ -478,6 +478,15 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         else bouquet.remove(row);
         updateBill();
     }
+        void restock() {
+        int row = table.getSelectedRow();
+              if (row != -1) {
+            flowers.get(row).addStock(10);
+            refresh();
+            table.setRowSelectionInterval(row, row);
+        }
+    }
+
 
 
 
