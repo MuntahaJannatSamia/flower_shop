@@ -343,6 +343,8 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         wrapBox.setAlignmentX(Component.LEFT_ALIGNMENT);
          wrapBox.setMaximumSize(new Dimension(Integer.MAX_VALUE, 30));
         wrapBox.addActionListener(e -> updateBill());
+          form.add(wrapBox);
+        form.add(Box.createVerticalStrut(15));
     
 
             
