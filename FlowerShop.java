@@ -408,6 +408,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         row.add(makeLabel("Qty:"));
         qtySpinner = new JSpinner(new SpinnerNumberModel(1, 1, 50, 1));
         row.add(qtySpinner);
+         row.add(makeButton("Add", GREEN, e -> addFlower()));
+        row.add(makeButton("Remove", DARK, e -> removeFlower()));
+        row.add(makeButton("Restock +10", PINK, e -> restock()));
+        p.add(row, BorderLayout.SOUTH);
+        return p;
+    }
 
 
 
