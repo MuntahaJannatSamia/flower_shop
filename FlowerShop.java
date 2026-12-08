@@ -495,6 +495,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         double cardCost = cardArea.getText().trim().isEmpty() ? 0 : cardPrice;
         return new double[]{flowersCost, wrapCost, cardCost};
     }
+       void checkout() {
+        if (bouquet.isEmpty()) {
+            JOptionPane.showMessageDialog(frame, "Add some flowers first.",
+                    "Empty", JOptionPane.WARNING_MESSAGE);
+            return;
+        }
 
 
 
