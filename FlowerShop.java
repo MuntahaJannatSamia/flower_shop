@@ -399,6 +399,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 return this;
             }
         };
+         for (int i = 0; i < cols.length; i++)
+            table.getColumnModel().getColumn(i).setCellRenderer(renderer);
+
+        p.add(new JScrollPane(table), BorderLayout.CENTER);
+
 
 
     
