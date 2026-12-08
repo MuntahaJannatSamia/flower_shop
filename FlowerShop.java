@@ -486,6 +486,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             table.setRowSelectionInterval(row, row);
         }
     }
+    
+    double[] totals() {
+        double flowersCost = 0;
+        for (int i : bouquet.keySet())
+            flowersCost += flowers.get(i).getPrice() * bouquet.get(i);
 
 
 
