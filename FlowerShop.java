@@ -364,6 +364,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
           JButton create = makeButton("Create Bouquet", PINK, e -> createBouquet());
         create.setAlignmentX(Component.LEFT_ALIGNMENT);
         form.add(create);
+          p.add(form, BorderLayout.CENTER);
+        return p;
+    }
     
 
             
