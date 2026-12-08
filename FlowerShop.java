@@ -418,6 +418,10 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
     JPanel buildRightSide() {
         JPanel right = new JPanel(new BorderLayout(0, 10));
         right.setBackground(BG);
+        JPanel preview = makePanel("Your Bouquet");
+        view = new BouquetView();
+        preview.add(view, BorderLayout.CENTER);
+        right.add(preview, BorderLayout.CENTER);
 
 
 
