@@ -422,6 +422,7 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         view = new BouquetView();
         preview.add(view, BorderLayout.CENTER);
         right.add(preview, BorderLayout.CENTER);
+        
         JPanel bill = makePanel("Order Bill");
         bill.setPreferredSize(new Dimension(300, 250));
         billArea = new JTextArea();
@@ -429,6 +430,7 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         billArea.setBackground(BG);
         billArea.setEditable(false);
         bill.add(new JScrollPane(billArea), BorderLayout.CENTER);
+        
         JPanel row = new JPanel(new FlowLayout(FlowLayout.CENTER, 8, 4));
         row.setBackground(Color.WHITE);
         row.add(makeButton("Checkout", PINK, e -> checkout()));
