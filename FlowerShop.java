@@ -472,6 +472,13 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
     }
      void removeFlower() {
         int row = table.getSelectedRow();
+            if (row == -1 || !bouquet.containsKey(row)) return;
+        int left = bouquet.get(row) - (int) qtySpinner.getValue();
+        if (left > 0) bouquet.put(row, left);
+        else bouquet.remove(row);
+        updateBill();
+    }
+
 
 
 
