@@ -385,6 +385,20 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         table.getTableHeader().setBackground(PINK);
         table.getTableHeader().setForeground(Color.WHITE);
         table.getTableHeader().setFont(new Font("SansSerif", Font.BOLD, 14));
+        // centre the text, show a colour dot beside each flower,
+        // and show low stock (5 or less) in red
+        DefaultTableCellRenderer renderer = new DefaultTableCellRenderer() {
+            public Component getTableCellRendererComponent(JTable t, Object v,
+                                                           boolean sel, boolean focus, int row, int col) {
+                super.getTableCellRendererComponent(t, v, sel, focus, row, col);
+                setHorizontalAlignment(CENTER);
+                setIcon(col == 0 ? new ColorDot(flowers.get(row).getPetalColor()) : null);
+                setIconTextGap(8);
+                if (flowers.get(row).getStock() <= 5) setForeground(Color.RED);
+                else setForeground(DARK);
+                return this;
+            }
+        };
 
 
     
