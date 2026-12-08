@@ -368,6 +368,16 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         return p;
     }
     
+    // ---------- STEP 2: select flowers ----------
+    JPanel buildStep2() {
+        JPanel p = makePanel("Step 2: Select Flowers");
+
+        String[] cols = {"Flower", "Price", "Stock"};
+        model = new DefaultTableModel(cols, 0) {
+            public boolean isCellEditable(int r, int c) { return false; }
+        };
+
+    
 
             
     
