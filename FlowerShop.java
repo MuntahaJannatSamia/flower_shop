@@ -629,6 +629,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             // 6. flowers
             for (int k = 0; k < n; k++)
                 list.get(k).draw(g, (int) xs[k], (int) ys[k], (int) size);
+            // 7. personal card
+            String msg = cardArea.getText().trim();
+            if (!msg.isEmpty()) {
+                if (msg.length() > 12) msg = msg.substring(0, 12) + "...";
+                int cw = 100, ch = 34, cardX = w - cw - 8, cardY = h - ch - 8;
                 
 
 
