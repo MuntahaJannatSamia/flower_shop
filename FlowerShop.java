@@ -542,6 +542,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             sb.append(String.format("Wrap: %.0f BDT\n", t[1]));
             sb.append(String.format("Card: %.0f BDT\n", t[2]));
         }
+          sb.append("----------------------------\n");
+        sb.append("TOTAL: " + bdt(t[0] + t[1] + t[2]));
+        billArea.setText(sb.toString());
+        view.repaint();
+    }
 
 
 
