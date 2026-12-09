@@ -642,6 +642,15 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 g.setColor(DARK);
                 g.drawString(msg, cardX + 8, cardY + 21);
             }
+               // 8. hint text
+            if (n == 0) {
+                g.setFont(TEXT);
+                g.setColor(Color.GRAY);
+                String hint = bouquetCreated ? "Now select your flowers!" : "Create your bouquet to begin";
+                g.drawString(hint, cx - g.getFontMetrics().stringWidth(hint) / 2, coneTop / 2);
+            }
+        }
+    }
                 
 
 
