@@ -515,6 +515,16 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         cardArea.setText("");
         refresh();
     }
+    // ---------- REFRESH SCREEN ----------
+    void refresh() {                       // redraws table + bill + picture
+        if (model == null) return;
+        model.setRowCount(0);
+        for (Flower f : flowers) {
+            model.addRow(new Object[]{f.getName(),
+                    bdt(f.getPrice()), f.getStock()});
+        }
+        updateBill();
+    }
 
 
 
