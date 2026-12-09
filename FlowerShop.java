@@ -546,7 +546,18 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         billArea.setText(sb.toString());
         view.repaint();
     }
+ // ---------- THE LIVE BOUQUET PICTURE ----------
+    class BouquetView extends JPanel {
+        BouquetView() { setBackground(BG); }
 
+        protected void paintComponent(Graphics g0) {
+            super.paintComponent(g0);
+            Graphics2D g = (Graphics2D) g0;
+            g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+            int w = getWidth(), h = getHeight();
+            int cx = w / 2;
+            int coneTop = (int) (h * 0.62);
+            int tipY = h - 15;
 
 
 
