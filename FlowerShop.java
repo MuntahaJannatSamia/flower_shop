@@ -626,7 +626,9 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                     g.fillOval(cx - 7, by - 7, 14, 14);
                 }
             }
-
+            // 6. flowers
+            for (int k = 0; k < n; k++)
+                list.get(k).draw(g, (int) xs[k], (int) ys[k], (int) size);
                 
 
 
