@@ -595,6 +595,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                     idx++;
                 }
             }
+            // 4. stems
+            g.setStroke(new BasicStroke(2));
+            g.setColor(GREEN);
+            for (int k = 0; k < n; k++)
+                g.drawLine((int) xs[k], (int) ys[k], cx, coneTop + 15);
 
 
     
