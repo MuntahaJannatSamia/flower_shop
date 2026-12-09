@@ -531,6 +531,13 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         StringBuilder sb = new StringBuilder();
         sb.append("   PETAL & CO. RECEIPT\n");
         sb.append("----------------------------\n");
+          if (bouquetCreated) sb.append("Custom Bouquet\n");
+        for (int i : bouquet.keySet()) {
+            Flower f = flowers.get(i);
+            int q = bouquet.get(i);
+            sb.append(String.format("%-10s%3d x %4.0f = %6.0f\n",
+                    f.getName(), q, f.getPrice(), f.getPrice() * q));
+        }
 
 
 
