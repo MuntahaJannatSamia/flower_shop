@@ -525,6 +525,12 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
         }
         updateBill();
     }
+     void updateBill() {                    // redraws bill + picture only
+        if (billArea == null || view == null) return;
+        double[] t = totals();
+        StringBuilder sb = new StringBuilder();
+        sb.append("   PETAL & CO. RECEIPT\n");
+        sb.append("----------------------------\n");
 
 
 
