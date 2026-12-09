@@ -634,6 +634,14 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             if (!msg.isEmpty()) {
                 if (msg.length() > 12) msg = msg.substring(0, 12) + "...";
                 int cw = 100, ch = 34, cardX = w - cw - 8, cardY = h - ch - 8;
+                 g.setColor(Color.WHITE);
+                g.fillRoundRect(cardX, cardY, cw, ch, 8, 8);
+                g.setColor(PINK);
+                g.drawRoundRect(cardX, cardY, cw, ch, 8, 8);
+                g.setFont(new Font("Serif", Font.ITALIC, 12));
+                g.setColor(DARK);
+                g.drawString(msg, cardX + 8, cardY + 21);
+            }
                 
 
 
