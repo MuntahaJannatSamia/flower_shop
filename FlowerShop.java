@@ -559,7 +559,18 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             int coneTop = (int) (h * 0.62);
             int tipY = h - 15;
 
-
+// 1. list every flower the customer picked (mixed together)
+            ArrayList<Flower> list = new ArrayList<>();
+            boolean more = true;
+            int round = 0;
+            while (more) {
+                more = false;
+                for (int i : bouquet.keySet()) {
+                    if (bouquet.get(i) > round) { list.add(flowers.get(i)); more = true; }
+                }
+                round++;
+            }
+            int n = list.size();
 
 
 
