@@ -11,7 +11,7 @@ import java.awt.image.BufferedImage;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 
-
+//parent  class
 class Flower{
     private String name;          
     private double price;
