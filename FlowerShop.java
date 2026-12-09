@@ -600,6 +600,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             g.setColor(GREEN);
             for (int k = 0; k < n; k++)
                 g.drawLine((int) xs[k], (int) ys[k], cx, coneTop + 15);
+             // 5. wrapping
+            int wi = wrapBox.getSelectedIndex();
+            g.setStroke(new BasicStroke(1));
+            if (wi == 2) {                                   // luxury box
+                int bw = (int) (w * 0.5), bx = cx - bw / 2, by = coneTop + 5, bh = h - by - 12;
 
 
     
