@@ -582,6 +582,19 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 size = Math.max(size, 10);
             }
             double rowGap = size * 0.8, spacing = size * 0.9;
+            
+            // 3. work out the position of each flower (narrow at bottom, wide at top)
+            double[] xs = new double[n], ys = new double[n];
+            int idx = 0;
+            for (int r = 0; r < rows; r++) {
+                int c = Math.min(r + 3, n - idx);
+                double y = coneTop - 10 - size / 2 - r * rowGap;
+                for (int j = 0; j < c; j++) {
+                    xs[idx] = cx + (j - (c - 1) / 2.0) * spacing;
+                    ys[idx] = y;
+                    idx++;
+                }
+            }
 
 
     
