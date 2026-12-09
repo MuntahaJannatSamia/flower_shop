@@ -617,6 +617,16 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 g.fillPolygon(cone);
                 g.setColor(wi == 1 ? PINK : wrapColors[0].darker());
                 g.drawPolygon(cone);
+                     if (wi == 1) {                               // satin ribbon bow
+                    int by = coneTop + (int) ((tipY - coneTop) * 0.4);
+                    g.setColor(PINK);
+                    g.fillOval(cx - 32, by - 9, 28, 18);
+                    g.fillOval(cx + 4, by - 9, 28, 18);
+                    g.setColor(PINK.darker());
+                    g.fillOval(cx - 7, by - 7, 14, 14);
+                }
+            }
+
                 
 
 
