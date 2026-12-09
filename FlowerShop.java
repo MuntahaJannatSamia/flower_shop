@@ -538,6 +538,10 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             sb.append(String.format("%-10s%3d x %4.0f = %6.0f\n",
                     f.getName(), q, f.getPrice(), f.getPrice() * q));
         }
+         if (bouquetCreated) {
+            sb.append(String.format("Wrap: %.0f BDT\n", t[1]));
+            sb.append(String.format("Card: %.0f BDT\n", t[2]));
+        }
 
 
 
