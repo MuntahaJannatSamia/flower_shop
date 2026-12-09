@@ -613,6 +613,11 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 int half = (int) (w * 0.3);
                 Polygon cone = new Polygon(new int[]{cx - half, cx + half, cx},
                         new int[]{coneTop, coneTop, tipY}, 3);
+                  g.setColor(wrapColors[wi]);
+                g.fillPolygon(cone);
+                g.setColor(wi == 1 ? PINK : wrapColors[0].darker());
+                g.drawPolygon(cone);
+                
 
 
     
