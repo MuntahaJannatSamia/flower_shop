@@ -572,7 +572,16 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             }
             int n = list.size();
 
-
+ // 2. work out rows and flower size so everything fits
+            int rows = 0, cap = 0;
+            while (cap < n) { cap += rows + 3; rows++; }
+            double size = 46;
+            if (rows > 0) {
+                size = Math.min(46, (coneTop - 15) / (0.8 * (rows - 1) + 1));
+                size = Math.min(size, (w - 20) / (0.9 * (rows + 2) + 1));
+                size = Math.max(size, 10);
+            }
+            double rowGap = size * 0.8, spacing = size * 0.9;
 
 
     
