@@ -651,6 +651,13 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
             }
         }
     }
+     public static void main(String[] args) {
+        try {
+            UIManager.setLookAndFeel(UIManager.getCrossPlatformLookAndFeelClassName());
+        } catch (Exception e) { }
+        SwingUtilities.invokeLater(() -> new FlowerShop());
+    }
+}
                 
 
 
