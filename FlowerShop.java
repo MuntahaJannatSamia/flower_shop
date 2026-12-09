@@ -609,6 +609,10 @@ JLabel title = new JLabel("\u2740 Petal & Co. Flower Shop \u2740", JLabel.CENTER
                 g.fillRoundRect(bx, by, bw, bh, 12, 12);
                 g.setColor(new Color(0xD4AF37));
                 g.fillRect(cx - 6, by, 12, bh);
+                    } else {                                         // paper cone
+                int half = (int) (w * 0.3);
+                Polygon cone = new Polygon(new int[]{cx - half, cx + half, cx},
+                        new int[]{coneTop, coneTop, tipY}, 3);
 
 
     
